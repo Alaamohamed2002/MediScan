@@ -1,1 +1,13 @@
 .env
+venv/
+.venv/
+__pycache__/
+*.pyc
+db.sqlite3
+media/
+staticfiles/
+contact.html
+contact1.html
+contact1
+contact
+profile
