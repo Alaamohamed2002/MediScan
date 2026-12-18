@@ -1,11 +1,26 @@
-.env
-venv/
-.venv/
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
+*.sqlite3
 db.sqlite3
+.venv/
+venv/
+env/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Uploaded and collected files
 media/
 staticfiles/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local scratch files (kept from the original .gitignore)
 contact.html
 contact1.html
 contact1
